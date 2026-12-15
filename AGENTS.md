@@ -40,3 +40,6 @@ Native Module, isolierte Worker und Sandboxen gemäß [ADR-0005](docs/architectu
 
 ## Datenhaltung
 Hybrid / DB First gemäß [ADR-0006](docs/architecture/decisions/0006-db-first-storage.md). Keine konkurrierenden autoritativen Datenquellen.
+
+## Legacy-Integration
+Bei Migrationen verbindliche Herkunftsregeln und [Migrationskonzept](docs/architecture/legacy-integration.md) beachten. Keine ungeprüfte Übernahme, auch nicht über Adapter oder Portierung.
