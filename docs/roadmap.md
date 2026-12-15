@@ -46,3 +46,6 @@ Kein Aufschieben von Sicherheit, Herkunft, Lokalisierung, Dokumentation und Test
 
 ## Ergänzende Konzeptionsphase: Legacy Integration
 Migrationsstandard parallel zur Vertragsplanung ausarbeiten; Pilotmigration erst nach geeigneten Core-/Host-/Storage-/SDK-Verträgen und Herkunftsfreigabe. Siehe [Legacy Integration](architecture/legacy-integration.md).
+
+## Core-Detailplanung
+Siehe [Core-Spezifikation](architecture/core-specification.md). Anschließend Game-Engine-Konzeption; Runtime bleibt optional und vom Editor getrennt.
