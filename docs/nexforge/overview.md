@@ -32,3 +32,6 @@ Die Shell soll browserfähige Szenarien berücksichtigen, aber keine Browserpfli
 
 ## Abnahme
 Mindestens zwei separat installierte Editor-Module registrieren Views und Commands, teilen eine Entität, arbeiten in Deutsch/Englisch, überstehen Modul-Deaktivierung und sind durch Humans und Agenten dokumentiert nutzbar.
+
+## UX-Vertiefung
+Siehe [UX- und Interaktionsarchitektur](ux-architecture.md) und [hybride Hostarchitektur](../architecture/decisions/0002-hybrid-hosts.md).
