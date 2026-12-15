@@ -63,3 +63,5 @@ Projekt-README und `docs/` dokumentieren die Produktvision ehrlich. `AGENTS.md` 
 - [ADR-0007: Engine-Auswahl auf Projektebene](architecture/decisions/0007-project-engine-selection.md)
 
 - [ADR-0008: Engine Agnostic · Project Based · Godot First](architecture/decisions/0008-engine-agnostic-godot-first.md)
+
+- [World Architecture Profiles](worldweaver/world-architecture-profiles.md)
