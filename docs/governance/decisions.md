@@ -11,3 +11,6 @@ Konkrete APIs, SDK-Syntax, Host-/Storage-/Renderer-Technik, Lizenz, Domain/Marke
 
 ## Release-Gates
 Dokumentierte Herkunft und Lizenz; kompatible Abhängigkeiten; erforderliche Human-/AI-/API-Dokumentation; vollständige initiale DE/EN-Referenzlokalisierung; Tests; sichere Updates und Datenmigration; keine bewusst funktionslosen Features.
+
+## Ergänzung 2026-12-15
+Hybride Hostarchitektur akzeptiert: [ADR-0002](../architecture/decisions/0002-hybrid-hosts.md). Core-Grenzen, Transaktionsmodell und Nexforge UX sind ergänzende Entwürfe zur Review.
