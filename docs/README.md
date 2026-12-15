@@ -61,3 +61,5 @@ Projekt-README und `docs/` dokumentieren die Produktvision ehrlich. `AGENTS.md` 
 - [Platform Core – technische Spezifikation](architecture/core-specification.md)
 
 - [ADR-0007: Engine-Auswahl auf Projektebene](architecture/decisions/0007-project-engine-selection.md)
+
+- [ADR-0008: Engine Agnostic · Project Based · Godot First](architecture/decisions/0008-engine-agnostic-godot-first.md)
