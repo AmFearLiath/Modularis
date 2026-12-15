@@ -36,3 +36,6 @@ Transportprotokolle, Schema-Draft, Persistenzbackend, Transaktionsmodell, Concur
 
 ## Transaktionsmodell
 Der ergänzende [Architekturentwurf](transactions.md) konkretisiert Revisionen, Change Sets, Konflikte, Undo und Recovery.
+
+## DB First
+Die autoritative strukturierte Projektdatenhaltung folgt [ADR-0006](decisions/0006-db-first-storage.md). Dateien bleiben ergänzende Speicher- und Austauschressourcen.
