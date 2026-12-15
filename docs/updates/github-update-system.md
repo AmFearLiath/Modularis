@@ -36,7 +36,7 @@ Jede Komponente hat eigene ID, SemVer-Version, installierten Host, API-Range, De
 - ZIP/TAR/Module vor Entpacken auf Traversal, Symlinks, unzulässige Pfade, Größe und Dateitypen prüfen.
 - Private Repositories nur mit minimal nötigen Tokens/Apps und Secret Store; Token niemals ins Exportpaket.
 - Repository-Änderungen, Action-Builds und Release-Artefakte sind getrennte Vertrauensebenen.
-- Zero-AS H FALL-Herkunftsgate vor Aufnahme fremder/alter Komponenten.
+- Zero-ASHFALL-Herkunftsgate vor Aufnahme fremder/alter Komponenten.
 
 ## 6. Updateablauf
 1. GitHub-Releases für registrierte Quellen entdecken.
