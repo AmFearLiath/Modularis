@@ -18,3 +18,5 @@ Datum: YYYY-MM-DD
 
 ## Entscheidungen
 - [ADR-0001: Produktidentität, Modularität und Zero ASHFALL](0001-product-and-provenance.md).
+
+- [ADR-0002: Hybride Hostarchitektur](0002-hybrid-hosts.md).
