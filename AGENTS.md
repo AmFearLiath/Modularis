@@ -31,3 +31,6 @@ Das Repository befindet sich in der Konzeptphase; keine laufende Engine annehmen
 
 ## Verbindliche Namensregel
 Kein Produktname (Modularis, Nexforge, Worldweaver) im Quellcode oder in technischen Identifikatoren. Branding ausschließlich über externe Ressourcen. Siehe [ADR-0003](docs/architecture/decisions/0003-brand-neutral-code.md).
+
+## Primäre Programmiersprachen
+Rust für Core und native Systeme, TypeScript für interaktive Oberflächen. Bibliotheken bleiben bis zur jeweiligen Entscheidung offen. Siehe [ADR-0004](docs/architecture/decisions/0004-primary-languages.md).
