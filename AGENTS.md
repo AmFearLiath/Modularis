@@ -37,3 +37,6 @@ Rust für Core und native Systeme, TypeScript für interaktive Oberflächen. Bib
 
 ## Hybride Modulausführung
 Native Module, isolierte Worker und Sandboxen gemäß [ADR-0005](docs/architecture/decisions/0005-hybrid-execution.md). Selektive Recovery, keine unkontrollierten Prozessrechte oder destruktiven Resets.
+
+## Datenhaltung
+Hybrid / DB First gemäß [ADR-0006](docs/architecture/decisions/0006-db-first-storage.md). Keine konkurrierenden autoritativen Datenquellen.
