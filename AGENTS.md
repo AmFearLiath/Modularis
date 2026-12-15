@@ -49,3 +49,6 @@ Pro Projekt, niemals pro Gameplay-Modul; siehe [ADR-0007](docs/architecture/deci
 
 ## Engine-Strategie
 Engine Agnostic · Project Based · Godot First gemäß [ADR-0008](docs/architecture/decisions/0008-engine-agnostic-godot-first.md). Keine eigene vollständige Engine als initiales Ziel; neutrale Fachverträge ohne enginespezifische Typen.
+
+## Weltarchitektur
+Worldweaver darf keine feste Weltart voraussetzen. Projektbezogene, erweiterbare Weltprofile gemäß [World Architecture Profiles](docs/worldweaver/world-architecture-profiles.md); Engine-Auswahl bleibt separat.
