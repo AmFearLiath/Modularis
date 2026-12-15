@@ -22,3 +22,5 @@ Datum: YYYY-MM-DD
 - [ADR-0002: Hybride Hostarchitektur](0002-hybrid-hosts.md).
 
 - [ADR-0003: Markenunabhängiger Quellcode](0003-brand-neutral-code.md)
+
+- [ADR-0004: Rust und TypeScript](0004-primary-languages.md)
