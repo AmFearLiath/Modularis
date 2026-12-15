@@ -31,3 +31,6 @@ Bootstrap ohne Gameplay/UI; zwei unabhängige Module; fehlende optionale Capabil
 
 ## Ergänzung: Prozessmanagement
 Der Supervisor ist ein privilegierter Infrastrukturservice außerhalb des minimalen Core. Siehe [ADR-0005](decisions/0005-hybrid-execution.md) und [Detailentwurf](process-supervision.md).
+
+## Technische Vertiefung
+Siehe [Core-Spezifikation](core-specification.md) für den Detailentwurf.
