@@ -57,3 +57,6 @@ Browser, Desktop, Headless-CLI, Server und Web können später durch Host-Adapte
 
 ## Vertiefung
 Die hybride Hostarchitektur ist gemäß [ADR-0002](decisions/0002-hybrid-hosts.md) beschlossen. Die konkrete Hostpriorisierung bleibt offen. Siehe [Core-Grenzen](core-boundaries.md) und [Transaktionsmodell](transactions.md) für die ergänzenden Entwürfe.
+
+## Engine-Strategie
+[ADR-0008](decisions/0008-engine-agnostic-godot-first.md) legt Engine Agnostic · Project Based · Godot First fest. Eigene vollständige Engine ist kein initiales Ziel; optionale Runtime-Komponenten ergänzen bestehende Engines.
