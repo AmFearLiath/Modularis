@@ -98,3 +98,6 @@ Manifest-Schema, Runtime-Plugin-Loader, Isolationsmodell, Storage-Provider, bin�
 
 ## Migrierte Module
 Auch migrierte Module erfüllen sämtliche Modul-, API-, Dokumentations- und Herkunftsvorgaben. Siehe [Migrationskonzept](../architecture/legacy-integration.md).
+
+## Engine-Kontext
+Engine-Auswahl ausschließlich auf Projektebene gemäß [ADR-0007](../architecture/decisions/0007-project-engine-selection.md). Module deklarieren Capabilities und Kompatibilitätsgrenzen, keine eigene Engine-Auswahl.
