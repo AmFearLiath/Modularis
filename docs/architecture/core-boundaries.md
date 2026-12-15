@@ -28,3 +28,6 @@ Vor Aktivierung Herkunft, Integrität, Hostfähigkeiten, Rechte, Versionen, Date
 
 ## Abnahme
 Bootstrap ohne Gameplay/UI; zwei unabhängige Module; fehlende optionale Capability; zyklische Abhängigkeit abweisen; Aktivierungsfehler ohne Registry-Leak; Deaktivierung während Task; Rechteprüfung auch headless; kein Zugriff auf private Daten anderer Module. Konkrete Manifest- und Isolationstechnik bleibt offen.
+
+## Ergänzung: Prozessmanagement
+Der Supervisor ist ein privilegierter Infrastrukturservice außerhalb des minimalen Core. Siehe [ADR-0005](decisions/0005-hybrid-execution.md) und [Detailentwurf](process-supervision.md).
