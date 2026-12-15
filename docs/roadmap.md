@@ -49,3 +49,6 @@ Migrationsstandard parallel zur Vertragsplanung ausarbeiten; Pilotmigration erst
 
 ## Core-Detailplanung
 Siehe [Core-Spezifikation](architecture/core-specification.md). Anschließend Game-Engine-Konzeption; Runtime bleibt optional und vom Editor getrennt.
+
+## Engine-Integration
+Godot als erste Referenzintegration gemäß [ADR-0008](architecture/decisions/0008-engine-agnostic-godot-first.md). Weitere Adapter erst nach Pilotvalidierung; keine eigene vollständige Engine im initialen Umfang.
