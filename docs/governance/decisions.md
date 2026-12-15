@@ -17,3 +17,6 @@ Hybride Hostarchitektur akzeptiert: [ADR-0002](../architecture/decisions/0002-hy
 
 ## Technologieentscheidung 2026-12-15
 Rust und TypeScript akzeptiert: [ADR-0004](../architecture/decisions/0004-primary-languages.md). Frameworks und Bibliotheken bleiben offen.
+
+## Modulausführung
+Hybrid und selektive Prozessüberwachung akzeptiert: [ADR-0005](../architecture/decisions/0005-hybrid-execution.md).
