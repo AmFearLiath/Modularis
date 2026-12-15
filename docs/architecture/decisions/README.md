@@ -24,3 +24,5 @@ Datum: YYYY-MM-DD
 - [ADR-0003: Markenunabhängiger Quellcode](0003-brand-neutral-code.md)
 
 - [ADR-0004: Rust und TypeScript](0004-primary-languages.md)
+
+- [ADR-0005: Hybride Modulausführung](0005-hybrid-execution.md)
