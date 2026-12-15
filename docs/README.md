@@ -1,0 +1,40 @@
+# Modularis – Dokumentationszentrum
+
+**Stand:** Dezember 2026 · **Phase:** Architektur und Konzeption. Die Dokumente beschreiben Zielsysteme und Anforderungen, keine bereits fertiggestellte Runtime.
+
+## Einstieg
+- [Vision und Anforderungen](product/vision.md)
+- [Gesamtsystemarchitektur](architecture/overview.md)
+- [Daten- und API-Architektur](architecture/data-and-api.md)
+- [Architekturentscheidungen](architecture/decisions/README.md)
+- [Entwicklungsroadmap](roadmap.md)
+
+## Module
+- [Modulstandard und SDK](modules/standard.md)
+- [Vollständiger Ziel-Modulkatalog](modules/catalog.md)
+- [Story Manager](modules/story-manager.md)
+- [User Manager](modules/user-manager.md)
+- [Import, Export, Savegames](modules/data-exchange.md)
+- [Modulintegration](modules/integration.md)
+
+## Produkte und Systeme
+- [Nexforge Studio](nexforge/overview.md)
+- [Worldweaver](worldweaver/overview.md)
+- [Theme System](themes/overview.md)
+- [Lokalisierung](i18n/overview.md)
+
+## KI und Dokumentation
+- [AI Workspace](ai/overview.md)
+- [AI Tool Contracts](ai/tool-contracts.md)
+- [Dokumentationsstandard](documentation/standard.md)
+- [Documentation Center](documentation/center.md)
+
+## Betrieb und Governance
+- [GitHub Update Center](updates/github-update-system.md)
+- [Security](security/overview.md)
+- [Zero ASHFALL / Provenance](governance/provenance.md)
+- [Änderungs- und Entscheidungsprozess](governance/decisions.md)
+- [English overview](en/overview.md)
+
+## Konvention
+Projekt-README und `docs/` dokumentieren die Produktvision ehrlich. `AGENTS.md` ist der Agenten-Einstieg. Künftige Module benötigen jeweils eigene vollständige Human- und AI-Dokumentation sowie gegebenenfalls zwei getrennte API-Dokumentationen.

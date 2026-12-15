@@ -1,0 +1,26 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.local
+*.log
+logs/
+tmp/
+temp/
+.cache/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+secrets/
+*.pem
+*.key
+# Future generated artifacts
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+runtime-data/
+savegames/
+backups/

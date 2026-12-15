@@ -1,0 +1,20 @@
+# Architecture Decision Records
+
+Architekturentscheidungen sind versionierte Dokumente und nicht ausschließlich Chatbeschlüsse.
+
+## ADR-Vorlage
+```markdown
+# ADR-XXXX: Titel
+Status: proposed | accepted | superseded | rejected
+Datum: YYYY-MM-DD
+## Kontext
+## Entscheidung
+## Alternativen
+## Konsequenzen
+## Auswirkungen auf Module/APIs/Daten
+## Sicherheit, Dokumentation, i18n
+## Migration und Tests
+```
+
+## Entscheidungen
+- [ADR-0001: Produktidentität, Modularität und Zero ASHFALL](0001-product-and-provenance.md).
