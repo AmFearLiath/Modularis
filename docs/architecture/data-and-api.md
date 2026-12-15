@@ -33,3 +33,6 @@ Projektdatei nennt gewünschte Capabilities; ein Lockfile fixiert konkrete Versi
 
 ## Offene Technikentscheidungen
 Transportprotokolle, Schema-Draft, Persistenzbackend, Transaktionsmodell, Concurrency und Offline-Synchronisation werden per ADR fixiert.
+
+## Transaktionsmodell
+Der ergänzende [Architekturentwurf](transactions.md) konkretisiert Revisionen, Change Sets, Konflikte, Undo und Recovery.
