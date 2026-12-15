@@ -30,3 +30,5 @@ Datum: YYYY-MM-DD
 - [ADR-0006: Hybrid / DB First](0006-db-first-storage.md)
 
 - [ADR-0007: Engine-Auswahl auf Projektebene](0007-project-engine-selection.md)
+
+- [ADR-0008: Engine Agnostic · Project Based · Godot First](0008-engine-agnostic-godot-first.md)
