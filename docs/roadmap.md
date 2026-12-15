@@ -43,3 +43,6 @@ Umfangreiche Spielmechaniken, Visual Logic, weitere Editoren, Multiplayer, Commu
 
 ## Alle Phasen
 Kein Aufschieben von Sicherheit, Herkunft, Lokalisierung, Dokumentation und Tests.
+
+## Ergänzende Konzeptionsphase: Legacy Integration
+Migrationsstandard parallel zur Vertragsplanung ausarbeiten; Pilotmigration erst nach geeigneten Core-/Host-/Storage-/SDK-Verträgen und Herkunftsfreigabe. Siehe [Legacy Integration](architecture/legacy-integration.md).
