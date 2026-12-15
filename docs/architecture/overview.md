@@ -54,3 +54,6 @@ Browser, Desktop, Headless-CLI, Server und Web können später durch Host-Adapte
 - Ein Agent nutzt dieselbe validierte Operation wie die UI.
 - Inkompatible Versionen werden vor Aktivierung gemeldet.
 - Ein Projekt einer anderen Genreklasse funktioniert auf demselben Core.
+
+## Vertiefung
+Die hybride Hostarchitektur ist gemäß [ADR-0002](decisions/0002-hybrid-hosts.md) beschlossen. Die konkrete Hostpriorisierung bleibt offen. Siehe [Core-Grenzen](core-boundaries.md) und [Transaktionsmodell](transactions.md) für die ergänzenden Entwürfe.
