@@ -46,3 +46,5 @@ Projekt-README und `docs/` dokumentieren die Produktvision ehrlich. `AGENTS.md` 
 - [Daten- und Transaktionsmodell](architecture/transactions.md)
 - [Nexforge UX](nexforge/ux-architecture.md)
 - [ADR-0002: Hybride Hosts](architecture/decisions/0002-hybrid-hosts.md)
+
+- [ADR-0003: Markenunabhängiger Quellcode](architecture/decisions/0003-brand-neutral-code.md)
