@@ -55,3 +55,5 @@ Projekt-README und `docs/` dokumentieren die Produktvision ehrlich. `AGENTS.md` 
 - [ADR-0005: Hybride Modulausführung](architecture/decisions/0005-hybrid-execution.md)
 
 - [ADR-0006: Hybrid / DB First](architecture/decisions/0006-db-first-storage.md)
+
+- [Legacy Integration & Module Migration](architecture/legacy-integration.md)
