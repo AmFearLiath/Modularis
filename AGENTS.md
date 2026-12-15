@@ -34,3 +34,6 @@ Kein Produktname (Modularis, Nexforge, Worldweaver) im Quellcode oder in technis
 
 ## Primäre Programmiersprachen
 Rust für Core und native Systeme, TypeScript für interaktive Oberflächen. Bibliotheken bleiben bis zur jeweiligen Entscheidung offen. Siehe [ADR-0004](docs/architecture/decisions/0004-primary-languages.md).
+
+## Hybride Modulausführung
+Native Module, isolierte Worker und Sandboxen gemäß [ADR-0005](docs/architecture/decisions/0005-hybrid-execution.md). Selektive Recovery, keine unkontrollierten Prozessrechte oder destruktiven Resets.
