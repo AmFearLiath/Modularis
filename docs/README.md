@@ -59,3 +59,5 @@ Projekt-README und `docs/` dokumentieren die Produktvision ehrlich. `AGENTS.md` 
 - [Legacy Integration & Module Migration](architecture/legacy-integration.md)
 
 - [Platform Core – technische Spezifikation](architecture/core-specification.md)
+
+- [ADR-0007: Engine-Auswahl auf Projektebene](architecture/decisions/0007-project-engine-selection.md)
