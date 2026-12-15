@@ -46,3 +46,6 @@ Bei Migrationen verbindliche Herkunftsregeln und [Migrationskonzept](docs/archit
 
 ## Engine-Auswahl
 Pro Projekt, niemals pro Gameplay-Modul; siehe [ADR-0007](docs/architecture/decisions/0007-project-engine-selection.md).
+
+## Engine-Strategie
+Engine Agnostic · Project Based · Godot First gemäß [ADR-0008](docs/architecture/decisions/0008-engine-agnostic-godot-first.md). Keine eigene vollständige Engine als initiales Ziel; neutrale Fachverträge ohne enginespezifische Typen.
