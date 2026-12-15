@@ -114,6 +114,7 @@ Eigenständige, vom Projektinhaber entwickelte Systeme, die **nicht** Bestandtei
 | [Sicherheit](docs/security/overview.md) | Trust Boundaries, Secrets, Rechte |
 | [Roadmap](docs/roadmap.md) | Schritte und Abnahmekriterien |
 | [Agentenanweisungen](AGENTS.md) | Regeln für Entwicklungsagenten |
+| [GitHub-Einstellungen](docs/repository/github-settings.md) | Repository-Konfiguration und noch offene Einstellungen |
 
 ## Entwicklungsstand und Einstieg
 

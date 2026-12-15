@@ -11,6 +11,7 @@
 
 ## Module
 - [Modulstandard und SDK](modules/standard.md)
+- [Dokumentationsvorlage für Module](modules/documentation-template.md)
 - [Vollständiger Ziel-Modulkatalog](modules/catalog.md)
 - [Story Manager](modules/story-manager.md)
 - [User Manager](modules/user-manager.md)
@@ -34,6 +35,7 @@
 - [Security](security/overview.md)
 - [Zero ASHFALL / Provenance](governance/provenance.md)
 - [Änderungs- und Entscheidungsprozess](governance/decisions.md)
+- [Repository-Einstellungen](repository/github-settings.md)
 - [English overview](en/overview.md)
 
 ## Konvention
