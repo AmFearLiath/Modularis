@@ -20,3 +20,5 @@ Datum: YYYY-MM-DD
 - [ADR-0001: Produktidentität, Modularität und Zero ASHFALL](0001-product-and-provenance.md).
 
 - [ADR-0002: Hybride Hostarchitektur](0002-hybrid-hosts.md).
+
+- [ADR-0003: Markenunabhängiger Quellcode](0003-brand-neutral-code.md)
