@@ -20,3 +20,6 @@ Rust und TypeScript akzeptiert: [ADR-0004](../architecture/decisions/0004-primar
 
 ## Modulausführung
 Hybrid und selektive Prozessüberwachung akzeptiert: [ADR-0005](../architecture/decisions/0005-hybrid-execution.md).
+
+## Engine-Strategie
+Akzeptiert: [ADR-0008](../architecture/decisions/0008-engine-agnostic-godot-first.md), Engine Agnostic · Project Based · Godot First. Konkrete Bindings und Versionen offen.
