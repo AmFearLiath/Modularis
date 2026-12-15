@@ -14,3 +14,6 @@ Dokumentierte Herkunft und Lizenz; kompatible Abhängigkeiten; erforderliche Hum
 
 ## Ergänzung 2026-12-15
 Hybride Hostarchitektur akzeptiert: [ADR-0002](../architecture/decisions/0002-hybrid-hosts.md). Core-Grenzen, Transaktionsmodell und Nexforge UX sind ergänzende Entwürfe zur Review.
+
+## Technologieentscheidung 2026-12-15
+Rust und TypeScript akzeptiert: [ADR-0004](../architecture/decisions/0004-primary-languages.md). Frameworks und Bibliotheken bleiben offen.
