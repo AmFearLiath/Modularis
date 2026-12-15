@@ -26,3 +26,5 @@ Datum: YYYY-MM-DD
 - [ADR-0004: Rust und TypeScript](0004-primary-languages.md)
 
 - [ADR-0005: Hybride Modulausführung](0005-hybrid-execution.md)
+
+- [ADR-0006: Hybrid / DB First](0006-db-first-storage.md)
