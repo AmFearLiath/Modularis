@@ -28,3 +28,5 @@ Datum: YYYY-MM-DD
 - [ADR-0005: Hybride Modulausführung](0005-hybrid-execution.md)
 
 - [ADR-0006: Hybrid / DB First](0006-db-first-storage.md)
+
+- [ADR-0007: Engine-Auswahl auf Projektebene](0007-project-engine-selection.md)
