@@ -28,3 +28,6 @@ Anforderung lesen → betroffene Module/Schemas prüfen → Herkunft/Lizenz/Bere
 - `docs/roadmap.md`
 
 Das Repository befindet sich in der Konzeptphase; keine laufende Engine annehmen. Architekturentscheidungen in ADRs dokumentieren.
+
+## Verbindliche Namensregel
+Kein Produktname (Modularis, Nexforge, Worldweaver) im Quellcode oder in technischen Identifikatoren. Branding ausschließlich über externe Ressourcen. Siehe [ADR-0003](docs/architecture/decisions/0003-brand-neutral-code.md).
