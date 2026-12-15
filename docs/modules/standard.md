@@ -95,3 +95,6 @@ Das generische Research-Modul definiert Knoten, Voraussetzungen, Kosten, Dauer, 
 
 ## 13. Offene technische Festlegungen
 Manifest-Schema, Runtime-Plugin-Loader, Isolationsmodell, Storage-Provider, binäre Artefakte und API-Transport sind als ADRs zu entscheiden. Die dokumentierte Zielstruktur ist kein funktionsfähiges SDK.
+
+## Migrierte Module
+Auch migrierte Module erfüllen sämtliche Modul-, API-, Dokumentations- und Herkunftsvorgaben. Siehe [Migrationskonzept](../architecture/legacy-integration.md).
