@@ -43,3 +43,6 @@ Hybrid / DB First gemäß [ADR-0006](docs/architecture/decisions/0006-db-first-s
 
 ## Legacy-Integration
 Bei Migrationen verbindliche Herkunftsregeln und [Migrationskonzept](docs/architecture/legacy-integration.md) beachten. Keine ungeprüfte Übernahme, auch nicht über Adapter oder Portierung.
+
+## Engine-Auswahl
+Pro Projekt, niemals pro Gameplay-Modul; siehe [ADR-0007](docs/architecture/decisions/0007-project-engine-selection.md).
