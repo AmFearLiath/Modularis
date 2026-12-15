@@ -39,3 +39,6 @@ Worldweaver exportiert neutrale, versionierte Daten. Runtime, Quest, Story, NPC,
 
 ## Abnahme
 Beispielwelt erstellen, Seed reproduzieren, einzelnen Generator tauschen, manuelle Änderung schützen, Daten ohne Runtime exportieren, Referenzen validieren, API- und Human-/Agenten-Handbücher bereitstellen.
+
+## Weltprofile
+Projektbezogene, erweiterbare Weltarten und unabhängige Konfigurationsdimensionen gemäß [World Architecture Profiles](world-architecture-profiles.md).
