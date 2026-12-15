@@ -48,3 +48,5 @@ Projekt-README und `docs/` dokumentieren die Produktvision ehrlich. `AGENTS.md` 
 - [ADR-0002: Hybride Hosts](architecture/decisions/0002-hybrid-hosts.md)
 
 - [ADR-0003: Markenunabhängiger Quellcode](architecture/decisions/0003-brand-neutral-code.md)
+
+- [ADR-0004: Rust und TypeScript](architecture/decisions/0004-primary-languages.md)
